@@ -1,0 +1,86 @@
+
+body {
+  background: linear-gradient(135deg, #7e8892, #75778b);
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+
+.contenedor {
+  background-color: none;
+  padding: 35px 45px;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  width: 520px;
+  text-align: center;
+}
+
+
+.contenedor h2 {
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+
+.contenedor label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #000000;
+}
+
+
+.contenedor input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.contenedor input:focus {
+  border-color: #31333f;
+  box-shadow: 0 0 6px rgba(15, 17, 39, 0.5);
+}
+
+
+.contenedor button {
+  width: 100%;
+  padding: 10px;
+  background-color: #161930;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.contenedor button:hover {
+  background-color: #3d49a0;
+  transform: scale(1.03);
+}
+
+
+.contenedor table {
+    background-color: aliceblue;
+}
+
+.text1 {
+    background-color: white;
+    width: 500px;
+    height: 50px;
+    border-radius: 15px;
+    border: 1px solid #333131;
+}
+.text1 h2 {
+    text-align: right;
+}
